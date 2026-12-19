@@ -1,0 +1,706 @@
+/* Шрифты */
+@font-face {
+  font-family: "Montserrat";
+  src: url("fonts/Montserrat-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("fonts/Montserrat-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("fonts/Montserrat-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("fonts/Montserrat-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Макет собран для холста 360×2250 и масштабируется целиком под ширину экрана. */
+:root {
+  --scale: 1;
+  --cream: #f1e6d9;
+  --wine: #a52f30;
+  --kraft: #cb8844;
+  --umber: #7c4e1f;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #000;
+}
+
+body {
+  min-width: 320px;
+  color: #fff;
+  font-family: "Montserrat", "Arial", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: geometricPrecision;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.stage {
+  position: relative;
+  width: 100%;
+  height: calc(2250px * var(--scale));
+  overflow: hidden;
+  background: #000;
+}
+
+.poster {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 360px;
+  height: 2250px;
+  margin-left: -180px;
+  overflow: hidden;
+  transform: scale(var(--scale));
+  transform-origin: top center;
+}
+
+.scene {
+  position: relative;
+  width: 360px;
+  overflow: hidden;
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.scene img {
+  position: absolute;
+  display: block;
+  max-width: none;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+/* ── Обложка ─────────────────────────────────────────────── */
+.hero {
+  height: 594px;
+  background: #1b0f0c;
+}
+
+.hero__bg {
+  inset: 0;
+  width: 360px;
+  height: 594px;
+}
+
+.hero__shade {
+  top: 53px;
+  left: 0;
+  width: 360px;
+  height: 542px;
+  pointer-events: none;
+}
+
+.hero__title {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  margin: 0;
+  color: var(--cream);
+  font-weight: 400;
+}
+
+.hero__date,
+.hero__year {
+  z-index: 2;
+}
+.hero__date {
+  top: 249px;
+  left: 38px;
+  width: 284px;
+  height: 117px;
+}
+.hero__year {
+  top: 389px;
+  left: 102px;
+  width: 159px;
+  height: 71px;
+}
+
+.hero__born,
+.hero__age {
+  position: absolute;
+  z-index: 2;
+  display: block;
+  font-size: 36px;
+  line-height: 44px;
+  letter-spacing: 0;
+  white-space: nowrap;
+  color: var(--cream);
+}
+.hero__born {
+  top: 466px;
+  left: 45px;
+  font-weight: 700;
+}
+.hero__age {
+  top: 510px;
+  left: 7px;
+  font-weight: 900;
+}
+
+.hero__keepsake-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  transform-origin: 139px 83px;
+}
+
+.hero__keepsake {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 157px;
+  height: 268px;
+  background: url("images/hero-keepsake.png") no-repeat;
+  background-size: 675px 1200px;
+  background-position: -511.721px -280.011px;
+  transform-origin: 0 0;
+  transform: matrix(0.9117913, 0.4106539, -0.4106539, 0.9117913, 12.0552, -7);
+  pointer-events: none;
+}
+
+.hero__cutout {
+  position: absolute;
+  top: 0;
+  left: 161px;
+  z-index: 3;
+  width: 200px;
+  height: 192px;
+  pointer-events: none;
+  transform-origin: 50% 50%;
+}
+
+/* ── Стихи ───────────────────────────────────────────────── */
+.poem {
+  height: 252px;
+  background: var(--cream);
+}
+
+.poem__note {
+  top: 0;
+  left: 0;
+  width: 75px;
+  height: 38px;
+  pointer-events: none;
+}
+
+.poem__text {
+  position: absolute;
+  top: 37px;
+  left: 42px;
+  margin: 0;
+  color: #000;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 20px;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.poem__inset {
+  top: 211px;
+  left: 224px;
+  width: 129px;
+  height: 41px;
+  pointer-events: none;
+}
+
+/* ── Воспоминание ────────────────────────────────────────── */
+.remember {
+  height: 236px;
+  background: var(--wine);
+}
+
+.remember__photo {
+  top: 73px;
+  left: 189px;
+  width: 171px;
+  height: 163px;
+}
+
+.remember__mark {
+  top: 83px;
+  left: 16px;
+  width: 50px;
+  height: 45px;
+  pointer-events: none;
+}
+
+.remember__sticker {
+  top: 75px;
+  left: 72px;
+  width: 46px;
+  height: 46px;
+  pointer-events: none;
+}
+
+.remember__flower {
+  top: 166px;
+  left: 104px;
+  width: 57px;
+  height: 61px;
+  pointer-events: none;
+  transform-origin: 50% 50%;
+}
+
+.remember__whisper {
+  position: absolute;
+  top: 24px;
+  left: 16px;
+  z-index: 2;
+  margin: 0;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 18px;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.remember__title {
+  top: 29px;
+  left: 68px;
+  width: 222px;
+  height: 159px;
+  pointer-events: none;
+}
+
+/* ── Коллаж с письмом ────────────────────────────────────── */
+.envelope {
+  height: 401px;
+  background: var(--cream);
+}
+
+.envelope__circle--big {
+  top: 203px;
+  left: 138px;
+  width: 222px;
+  height: 198px;
+}
+
+.envelope__circle--small {
+  top: 0;
+  left: 0;
+  width: 98px;
+  height: 156px;
+}
+
+.envelope__card {
+  position: absolute;
+  top: 44px;
+  left: 50px;
+  z-index: 1;
+  width: 264px;
+  height: 317px;
+  background: var(--kraft);
+  box-shadow: inset 0 0 0 1px var(--umber);
+}
+
+.envelope__band {
+  position: absolute;
+  top: 184px;
+  z-index: 1;
+  width: 136px;
+  height: 43px;
+  background: var(--wine);
+}
+.envelope__band--left {
+  left: 0;
+}
+.envelope__band--right {
+  left: 224px;
+}
+
+.envelope__clipping {
+  top: 69px;
+  left: 230px;
+  z-index: 2;
+  width: 65px;
+  height: 25px;
+}
+
+.envelope__seal {
+  top: 270px;
+  left: 64px;
+  z-index: 2;
+  width: 68px;
+  height: 67px;
+}
+
+.envelope__label {
+  z-index: 3;
+  pointer-events: none;
+}
+.envelope__label--from {
+  top: 72px;
+  left: 68px;
+  width: 49px;
+  height: 9px;
+}
+.envelope__label--to {
+  top: 92px;
+  left: 68px;
+  width: 34px;
+  height: 9px;
+}
+
+.envelope__plaque {
+  position: absolute;
+  top: 184px;
+  left: 136px;
+  z-index: 4;
+  width: 88px;
+  height: 43px;
+  background: #1a1717;
+}
+
+.envelope__wreath {
+  top: 156px;
+  left: 130px;
+  z-index: 5;
+  width: 101px;
+  height: 101px;
+}
+
+.envelope__portrait {
+  top: 170px;
+  left: 153px;
+  z-index: 6;
+  width: 54px;
+  height: 69px;
+}
+
+/* ── Послание ────────────────────────────────────────────── */
+.message {
+  height: 400px;
+  background: var(--cream);
+}
+
+.message__circle--wide {
+  top: 216px;
+  left: 124px;
+  width: 236px;
+  height: 184px;
+}
+
+.message__circle--top {
+  top: 0;
+  left: 0;
+  width: 170px;
+  height: 154px;
+}
+
+.scene .garland {
+  position: absolute;
+  pointer-events: none;
+}
+
+/* Ветви поверх угловых кругов, но под самой карточкой */
+.garland--top {
+  top: 0;
+  left: 26px;
+  width: 309px;
+  height: 106px;
+}
+.garland--right {
+  top: 4px;
+  left: 250px;
+  width: 110px;
+  height: 348px;
+}
+.garland--bottom {
+  top: 279px;
+  left: 6px;
+  width: 348px;
+  height: 121px;
+}
+.garland--left {
+  top: 0;
+  left: 0;
+  width: 102px;
+  height: 348px;
+}
+
+.message__card {
+  position: absolute;
+  top: 34px;
+  left: 48px;
+  z-index: 2;
+  width: 264px;
+  height: 317px;
+  background: var(--kraft);
+  box-shadow: inset 0 0 0 1px var(--umber);
+}
+
+.message__frame {
+  top: 59px;
+  left: 140px;
+  z-index: 3;
+  width: 72px;
+  height: 88px;
+}
+
+.message__text {
+  position: absolute;
+  top: 164px;
+  left: 49px;
+  z-index: 4;
+  width: 263px;
+  margin: 0;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 24px;
+  letter-spacing: 0;
+  text-align: center;
+}
+
+/* ── Финал ───────────────────────────────────────────────── */
+.finale {
+  height: 368px;
+  margin-top: -1px;
+  background: var(--wine);
+}
+
+.finale__glow {
+  top: 126px;
+  left: 36.5px;
+  width: 327px;
+  height: 172px;
+  pointer-events: none;
+}
+
+.finale__title {
+  position: absolute;
+  top: 31px;
+  left: 24px;
+  z-index: 2;
+  width: 149px;
+  margin: 0;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 24px;
+  letter-spacing: 0;
+}
+
+.finale__image {
+  top: 104px;
+  left: 113px;
+  z-index: 3;
+  width: 235px;
+  height: 232px;
+  pointer-events: none;
+}
+
+/* ── Анимация коллажных элементов ────────────────────────── */
+
+/*
+ * Без JS и при prefers-reduced-motion элементы сразу стоят на своих местах.
+ * Класс has-motion включает появление, is-visible — запускает его, когда
+ * элемент оказался во вьюпорте. После «приземления» включается лёгкое
+ * бесконечное покачивание, которое не меняет итоговую композицию макета.
+ */
+.has-motion [data-reveal] {
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+.has-motion [data-reveal].is-visible {
+  opacity: 1;
+}
+
+.has-motion .hero__keepsake-layer.is-visible {
+  animation:
+    keepsake-enter 1.05s cubic-bezier(0.2, 0.76, 0.24, 1) 120ms both,
+    keepsake-idle 7.8s ease-in-out 1.35s infinite;
+}
+
+.has-motion .hero__cutout.is-visible {
+  animation:
+    cutout-enter 1.15s cubic-bezier(0.16, 0.84, 0.24, 1) 260ms both,
+    cutout-idle 8.8s ease-in-out 1.55s infinite;
+}
+
+.has-motion .remember__flower.is-visible {
+  animation:
+    flower-bloom 1.05s cubic-bezier(0.2, 0.8, 0.22, 1) 180ms both,
+    flower-breeze 5.6s ease-in-out 1.5s infinite;
+}
+
+/* Фотография «доезжает» в левый верхний угол и мягко оседает на место */
+@keyframes keepsake-enter {
+  0% {
+    opacity: 0;
+    filter: blur(4px);
+    transform: translate3d(28px, 34px, 0) rotate(-5.5deg) scale(0.86);
+  }
+  38% {
+    opacity: 1;
+  }
+  68% {
+    filter: blur(0);
+    transform: translate3d(-2.2px, -1.6px, 0) rotate(0.8deg) scale(1.014);
+  }
+  86% {
+    transform: translate3d(0.6px, 0.5px, 0) rotate(-0.25deg) scale(0.998);
+  }
+  100% {
+    opacity: 1;
+    filter: blur(0);
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+  }
+}
+
+@keyframes keepsake-idle {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  25% {
+    transform: translate3d(-0.8px, -2.1px, 0) rotate(-0.55deg);
+  }
+  55% {
+    transform: translate3d(1px, -3.2px, 0) rotate(0.65deg);
+  }
+  80% {
+    transform: translate3d(1.4px, -1px, 0) rotate(0.3deg);
+  }
+}
+
+/* Вырезка влетает справа сверху и чуть пружинит при посадке */
+@keyframes cutout-enter {
+  0% {
+    opacity: 0;
+    filter: blur(4px);
+    transform: translate3d(34px, -24px, 0) rotate(7deg) scale(0.82);
+  }
+  35% {
+    opacity: 1;
+  }
+  66% {
+    filter: blur(0);
+    transform: translate3d(-3px, 1.8px, 0) rotate(-1.25deg) scale(1.018);
+  }
+  84% {
+    transform: translate3d(1px, -0.5px, 0) rotate(0.4deg) scale(0.997);
+  }
+  100% {
+    opacity: 1;
+    filter: blur(0);
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+  }
+}
+
+@keyframes cutout-idle {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  28% {
+    transform: translate3d(1.5px, 1.4px, 0) rotate(0.65deg);
+  }
+  57% {
+    transform: translate3d(-1.2px, 2.8px, 0) rotate(-0.75deg);
+  }
+  80% {
+    transform: translate3d(-1.7px, 1px, 0) rotate(-0.35deg);
+  }
+}
+
+/* Цветок раскрывается, когда секция воспоминания появилась на экране */
+@keyframes flower-bloom {
+  0% {
+    opacity: 0;
+    filter: blur(3px);
+    transform: rotate(-52deg) scale(0.2);
+  }
+  52% {
+    opacity: 1;
+    filter: blur(0);
+    transform: rotate(7deg) scale(1.16);
+  }
+  74% {
+    transform: rotate(-3.5deg) scale(0.96);
+  }
+  90% {
+    transform: rotate(1.2deg) scale(1.015);
+  }
+  100% {
+    opacity: 1;
+    filter: blur(0);
+    transform: rotate(0deg) scale(1);
+  }
+}
+
+@keyframes flower-breeze {
+  0%,
+  100% {
+    transform: rotate(0deg) translate3d(0, 0, 0);
+  }
+  22% {
+    transform: rotate(-4.6deg) translate3d(-0.4px, -0.5px, 0);
+  }
+  48% {
+    transform: rotate(4.2deg) translate3d(0.5px, -1.6px, 0);
+  }
+  72% {
+    transform: rotate(-2.6deg) translate3d(-0.3px, 0.3px, 0);
+  }
+  88% {
+    transform: rotate(1.3deg) translate3d(0.2px, -0.4px, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .has-motion [data-reveal],
+  .has-motion [data-reveal].is-visible {
+    opacity: 1 !important;
+    filter: none !important;
+    transform: none !important;
+    animation: none !important;
+    will-change: auto;
+  }
+}

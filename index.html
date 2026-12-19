@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="Папе — 65! Страница-открытка с поздравлением, стихами и воспоминаниями.">
+  <title>Папе — 65!</title>
+  <link rel="preload" href="src/fonts/Montserrat-Black.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="src/main.css">
+  <script src="src/js/main.js" defer></script>
+</head>
+<body>
+  <div class="stage">
+    <main class="poster" aria-label="Поздравление с 65-летием">
+      <!-- Обложка -->
+      <section class="scene hero" aria-labelledby="hero-title">
+        <img class="hero__bg" src="src/images/hero-background.png" srcset="src/images/hero-background.png 1x, src/images/hero-background@2x.png 2x" width="360" height="594" alt="" aria-hidden="true" draggable="false">
+        <img class="hero__shade" src="src/images/hero-shade.png" srcset="src/images/hero-shade.png 1x, src/images/hero-shade@2x.png 2x" width="360" height="542" alt="" aria-hidden="true" draggable="false">
+
+        <h1 class="hero__title" id="hero-title" aria-label="19 декабря 1961 года родился папа. Шестьдесят пять.">
+          <img class="hero__date" src="src/images/date.png" srcset="src/images/date.png 1x, src/images/date@2x.png 2x" width="284" height="117" alt="" aria-hidden="true" draggable="false">
+          <img class="hero__year" src="src/images/year.png" srcset="src/images/year.png 1x, src/images/year@2x.png 2x" width="159" height="71" alt="" aria-hidden="true" draggable="false">
+          <span class="hero__born" aria-hidden="true">родился папа</span>
+          <span class="hero__age" aria-hidden="true">шестьдесят пять</span>
+        </h1>
+
+        <div class="hero__keepsake-layer" data-reveal aria-hidden="true">
+          <div class="hero__keepsake"></div>
+        </div>
+        <img class="hero__cutout" data-reveal src="src/images/hero-cutout.png" srcset="src/images/hero-cutout.png 1x, src/images/hero-cutout@2x.png 2x" width="200" height="192" alt="" aria-hidden="true" draggable="false">
+      </section>
+
+      <!-- Стихи -->
+      <section class="scene poem" aria-label="Стихотворение для папы">
+        <img class="poem__note" src="src/images/note-paper.png" srcset="src/images/note-paper.png 1x, src/images/note-paper@2x.png 2x" width="75" height="38" alt="" aria-hidden="true" draggable="false">
+        <p class="poem__text">
+          С днем рожденья, папа мой,<br>
+          Самый лучший и родной,<br>
+          Самый смелый, самый сильный,<br>
+          Добрый, умный и красивый!<br>
+          <br>
+          Папа! Будь всегда здоровым,<br>
+          В настроении веселом.<br>
+          «С днем рожденья!» — прокричу.<br>
+          Папа, я тебя люблю!
+        </p>
+        <img class="poem__inset" src="src/images/dad-inset.png" srcset="src/images/dad-inset.png 1x, src/images/dad-inset@2x.png 2x" width="129" height="41" alt="" aria-hidden="true" draggable="false">
+      </section>
+
+      <!-- Воспоминание -->
+      <section class="scene remember" aria-label="Воспоминание: мы шли из бани">
+        <img class="remember__photo" src="src/images/remember-photo.png" srcset="src/images/remember-photo.png 1x, src/images/remember-photo@2x.png 2x" width="171" height="163" alt="" aria-hidden="true" draggable="false">
+        <img class="remember__mark" src="src/images/remember-mark.png" srcset="src/images/remember-mark.png 1x, src/images/remember-mark@2x.png 2x" width="50" height="45" alt="" aria-hidden="true" draggable="false">
+        <img class="remember__sticker" src="src/images/remember-sticker.png" srcset="src/images/remember-sticker.png 1x, src/images/remember-sticker@2x.png 2x" width="46" height="46" alt="" aria-hidden="true" draggable="false">
+        <img class="remember__flower" data-reveal src="src/images/flower.png" srcset="src/images/flower.png 1x, src/images/flower@2x.png 2x" width="57" height="61" alt="" aria-hidden="true" draggable="false">
+        <p class="remember__whisper">мы шли из бани, ты<br>сказал, что&nbsp; в небе<br>инопланетяни?</p>
+        <img class="remember__title" src="src/images/remember-title.png" srcset="src/images/remember-title.png 1x, src/images/remember-title@2x.png 2x" width="222" height="159" alt="Помнишь???" draggable="false">
+      </section>
+
+      <!-- Коллаж с письмом -->
+      <section class="scene envelope" aria-label="От кого — кому">
+        <img class="envelope__circle envelope__circle--big" src="src/images/kraft-circle.png" srcset="src/images/kraft-circle.png 1x, src/images/kraft-circle@2x.png 2x" width="222" height="198" alt="" aria-hidden="true" draggable="false">
+        <img class="envelope__circle envelope__circle--small" src="src/images/kraft-circle-small.png" srcset="src/images/kraft-circle-small.png 1x, src/images/kraft-circle-small@2x.png 2x" width="98" height="156" alt="" aria-hidden="true" draggable="false">
+
+        <div class="envelope__card" aria-hidden="true"></div>
+        <div class="envelope__band envelope__band--left" aria-hidden="true"></div>
+        <div class="envelope__band envelope__band--right" aria-hidden="true"></div>
+
+        <img class="envelope__clipping" src="src/images/clipping.png" srcset="src/images/clipping.png 1x, src/images/clipping@2x.png 2x" width="65" height="25" alt="" aria-hidden="true" draggable="false">
+        <img class="envelope__seal" src="src/images/envelope-seal.png" srcset="src/images/envelope-seal.png 1x, src/images/envelope-seal@2x.png 2x" width="68" height="67" alt="" aria-hidden="true" draggable="false">
+
+        <img class="envelope__label envelope__label--from" src="src/images/label-from.png" srcset="src/images/label-from.png 1x, src/images/label-from@2x.png 2x" width="49" height="9" alt="От кого:" draggable="false">
+        <img class="envelope__label envelope__label--to" src="src/images/label-to.png" srcset="src/images/label-to.png 1x, src/images/label-to@2x.png 2x" width="34" height="9" alt="Кому:" draggable="false">
+
+        <div class="envelope__plaque" aria-hidden="true"></div>
+        <img class="envelope__wreath" src="src/images/wreath.png" srcset="src/images/wreath.png 1x, src/images/wreath@2x.png 2x" width="101" height="101" alt="" aria-hidden="true" draggable="false">
+        <img class="envelope__portrait" src="src/images/wreath-portrait.png" srcset="src/images/wreath-portrait.png 1x, src/images/wreath-portrait@2x.png 2x" width="54" height="69" alt="" aria-hidden="true" draggable="false">
+      </section>
+
+      <!-- Послание -->
+      <section class="scene message" aria-labelledby="message-title">
+        <img class="message__circle message__circle--wide" src="src/images/kraft-circle-wide.png" srcset="src/images/kraft-circle-wide.png 1x, src/images/kraft-circle-wide@2x.png 2x" width="236" height="184" alt="" aria-hidden="true" draggable="false">
+        <img class="message__circle message__circle--top" src="src/images/kraft-circle-top.png" srcset="src/images/kraft-circle-top.png 1x, src/images/kraft-circle-top@2x.png 2x" width="170" height="154" alt="" aria-hidden="true" draggable="false">
+
+        <img class="garland garland--top" src="src/images/garland-top.png" srcset="src/images/garland-top.png 1x, src/images/garland-top@2x.png 2x" width="309" height="106" alt="" aria-hidden="true" draggable="false">
+        <img class="garland garland--right" src="src/images/garland-right.png" srcset="src/images/garland-right.png 1x, src/images/garland-right@2x.png 2x" width="110" height="348" alt="" aria-hidden="true" draggable="false">
+        <img class="garland garland--bottom" src="src/images/garland-bottom.png" srcset="src/images/garland-bottom.png 1x, src/images/garland-bottom@2x.png 2x" width="348" height="121" alt="" aria-hidden="true" draggable="false">
+        <img class="garland garland--left" src="src/images/garland-left.png" srcset="src/images/garland-left.png 1x, src/images/garland-left@2x.png 2x" width="102" height="348" alt="" aria-hidden="true" draggable="false">
+
+        <div class="message__card" aria-hidden="true"></div>
+        <img class="message__frame" src="src/images/ornate-frame.png" srcset="src/images/ornate-frame.png 1x, src/images/ornate-frame@2x.png 2x" width="72" height="88" alt="" aria-hidden="true" draggable="false">
+
+        <h2 class="visually-hidden" id="message-title">Послание</h2>
+        <p class="message__text">Потом я воспринимала все спутники, как летающие тарелки</p>
+      </section>
+
+      <!-- Финал -->
+      <section class="scene finale" aria-labelledby="finale-title">
+        <img class="finale__glow" src="src/images/glow.png" srcset="src/images/glow.png 1x, src/images/glow@2x.png 2x" width="327" height="172" alt="" aria-hidden="true" draggable="false">
+        <h2 class="finale__title" id="finale-title">Поздравляю с днем рождения</h2>
+        <img class="finale__image" src="src/images/celebration.png" srcset="src/images/celebration.png 1x, src/images/celebration@2x.png 2x" width="235" height="232" alt="" aria-hidden="true" draggable="false">
+      </section>
+    </main>
+  </div>
+</body>
+</html>
